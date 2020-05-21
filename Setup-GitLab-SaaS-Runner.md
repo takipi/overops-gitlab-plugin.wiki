@@ -3,7 +3,7 @@
     version: "3.7"
 
     services:
-    gitlab-runner:
+      gitlab-runner:
         image: gitlab/gitlab-runner:latest
         container_name: gitlab-runner
         volumes:
